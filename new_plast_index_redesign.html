@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#087b55">
+<title>NEW PLAST | الشركة المتحدة نيو بلاست</title>
+<style>
+:root{--green:#087b55;--green2:#10a56e;--blue:#1267a5;--ink:#17352e;--muted:#64756f;--bg:#f5faf7;--line:#e2eee8;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green);font-size:20px}
+.logo{width:45px;height:45px;border-radius:14px;background:linear-gradient(145deg,var(--green),var(--blue));display:grid;place-items:center;color:white;font-size:19px;font-weight:bold}
+.brand small{display:block;font-size:10px;color:var(--muted);font-weight:600;letter-spacing:1px;line-height:1.2}
+nav{display:flex;gap:25px;color:#38584d;font-size:14px}nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 19px;border-radius:12px;background:var(--green);color:#fff;font-weight:bold;border:0;cursor:pointer}
+.btn.alt{background:#e9f5ef;color:var(--green)}.hero{padding:66px 0 54px;background:radial-gradient(circle at 12% 20%,#d8f2e5 0,transparent 29%),linear-gradient(120deg,#f6fbf8,#edf6fb)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}
+.tag{display:inline-block;background:#dff3e9;color:var(--green);padding:5px 13px;border-radius:30px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.25;margin:17px 0;color:#123e32}
+h1 span{color:var(--green)}.lead{color:#5d7169;max-width:520px;margin:0 0 25px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.visual{min-height:320px;border-radius:28px;background:linear-gradient(145deg,#0a805b,#07518a);padding:25px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%;width:260px;height:260px}.visual:after{width:360px;height:360px}
+.pipe-art{position:relative;z-index:1;width:85%;height:230px;display:flex;align-items:center;justify-content:center;gap:13px;transform:rotate(-8deg)}
+.pipe{height:190px;width:55px;border-radius:14px;background:linear-gradient(90deg,#087b4f,#35c88a 45%,#087b4f);box-shadow:12px 16px 22px #003b2c55;border:3px solid #ffffff55}
+.pipe:nth-child(2){height:145px;background:linear-gradient(90deg,#e7f7f0,#fff 45%,#b7d9cc)}
+.pipe:nth-child(3){height:175px;width:72px;background:linear-gradient(90deg,#0c6095,#58b2e7 45%,#0c6095)}
+.visual-label{position:absolute;bottom:18px;right:22px;color:#fff;font-size:12px;opacity:.9}
+section{padding:58px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:29px;margin:0 0 5px;color:#173f32}.section-head p{margin:0;color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 17px;text-align:center;transition:.2s}
+.cat:hover{transform:translateY(-4px);box-shadow:0 12px 25px #164b3010}
+.cat-icon{width:58px;height:58px;margin:0 auto 12px;border-radius:17px;background:#e8f6ef;color:var(--green);display:grid;place-items:center;font-size:27px}
+.cat h3{margin:0 0 3px;font-size:17px}.cat p{margin:0;color:var(--muted);font-size:12px}
+.products{background:#fff}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.product-art{height:160px;background:linear-gradient(135deg,#e7f5ed,#edf5fa);display:grid;place-items:center}
+.product-art .shape{width:75%;height:70px;border-radius:13px;background:linear-gradient(90deg,#07804f,#31c18a 48%,#08734b);box-shadow:0 12px 18px #0c654022;position:relative}
+.product-art .shape:before{content:"";position:absolute;left:10%;top:-8px;width:80%;height:15px;background:#a7e3c7;border-radius:50%;border:3px solid #08734b}
+.product:nth-child(2) .shape{width:65%;height:90px;border-radius:18px;background:linear-gradient(90deg,#e6e9e7,#fff,#cbd8d2)}
+.product:nth-child(3) .shape{width:85px;height:85px;border-radius:50%;background:linear-gradient(135deg,#147bb5,#78c8ed)}
+.product-info{padding:17px}.product-info h3{margin:0 0 5px;font-size:17px}.product-info p{margin:0 0 12px;color:var(--muted);font-size:13px}
+.quote{background:linear-gradient(120deg,#075b8d,#087b55);color:#fff;text-align:center;padding:48px 20px;border-radius:25px}
+.quote h2{margin:0 0 8px;font-size:29px}.quote p{margin:0 auto 20px;color:#e2f4ed;max-width:600px}.quote .btn{background:#fff;color:var(--green)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px}.contact-card h3{margin:0 0 12px}.contact-card p{margin:7px 0;color:#536b61}
+footer{background:#123c32;color:#d8eee5;padding:28px 0;text-align:center;font-size:13px}footer strong{color:#fff}
+.float{position:fixed;bottom:18px;left:18px;background:#19a85b;color:white;border-radius:50px;padding:12px 17px;font-weight:bold;box-shadow:0 7px 20px #003b2450;z-index:20}
+@media(max-width:760px){nav{display:none}.hero-grid{grid-template-columns:1fr}.visual{min-height:240px}.pipe-art{height:175px}.pipe{height:145px}.categories{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.hero{padding:42px 0}.section-head h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo">NP</span><span>NEW PLAST<small>الشركة المتحدة نيو بلاست</small></span></a>
+<nav><a href="#home">الرئيسية</a><a href="#categories">الأقسام</a><a href="#products">المنتجات</a><a href="#contact">تواصل معنا</a></nav>
+<a class="btn" href="https://wa.me/201067555201" target="_blank" rel="noopener">اطلب عرض سعر</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="tag">جودة تثق بها • حلول متكاملة للسباكة</span><h1>حلول متكاملة<br><span>لشبكات المياه والصرف</span></h1>
+<p class="lead">اكتشف منتجات NEW PLAST من المواسير والوصلات ومستلزمات السباكة. اطلب عرض سعر يناسب احتياجات مشروعك وتواصل مباشرة مع فريق المبيعات.</p>
+<div class="hero-actions"><a class="btn" href="#products">استعرض المنتجات</a><a class="btn alt" href="https://wa.me/201067555201" target="_blank" rel="noopener">تواصل واتساب</a></div></div>
+<div class="visual" aria-label="تصميم توضيحي لمواسير السباكة"><div class="pipe-art"><div class="pipe"></div><div class="pipe"></div><div class="pipe"></div></div><span class="visual-label">NEW PLAST • PLUMBING SOLUTIONS</span></div>
+</div></section>
+<section id="categories"><div class="wrap"><div class="section-head"><h2>تصفح أقسام المنتجات</h2><p>كل ما تحتاجه لمشروعات السباكة والتركيب في مكان واحد</p></div>
+<div class="categories">
+<div class="cat"><div class="cat-icon">◉</div><h3>مواسير المياه</h3><p>حلول شبكات المياه</p></div>
+<div class="cat"><div class="cat-icon">▤</div><h3>الصرف الصحي</h3><p>مواسير ومستلزمات الصرف</p></div>
+<div class="cat"><div class="cat-icon">⟲</div><h3>الوصلات</h3><p>وصلات ومستلزمات تركيب</p></div>
+<div class="cat"><div class="cat-icon">◈</div><h3>المحابس</h3><p>مستلزمات التحكم والتوصيل</p></div>
+</div></div></section>
+<section class="products" id="products"><div class="wrap"><div class="section-head"><h2>منتجات NEW PLAST</h2><p>اطلب المقاسات والأكواد المتاحة من فريق المبيعات</p></div>
+<div class="product-grid">
+<article class="product"><div class="product-art"><div class="shape"></div></div><div class="product-info"><h3>مواسير ووصلات PPR</h3><p>منتجات شبكات المياه بمقاسات متعددة حسب الكتالوج.</p><a class="btn alt" href="https://wa.me/201067555201?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D9%85%D9%88%D8%A7%D8%B3%D9%8A%D8%B1%20%D9%88%D9%88%D8%B5%D9%84%D8%A7%D8%AA%20PPR" target="_blank" rel="noopener">اطلب عرض سعر</a></div></article>
+<article class="product"><div class="product-art"><div class="shape"></div></div><div class="product-info"><h3>منتجات الصرف</h3><p>مواسير ومستلزمات أنظمة الصرف.</p><a class="btn alt" href="https://wa.me/201067555201?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D8%B1%D9%81" target="_blank" rel="noopener">اطلب عرض سعر</a></div></article>
+<article class="product"><div class="product-art"><div class="shape"></div></div><div class="product-info"><h3>وصلات ومستلزمات</h3><p>تشكيلة من الوصلات ومستلزمات التركيب.</p><a class="btn alt" href="https://wa.me/201067555201?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D9%84%D9%88%D8%B5%D9%84%D8%A7%D8%AA" target="_blank" rel="noopener">اطلب عرض سعر</a></div></article>
+</div></div></section>
+<section><div class="wrap"><div class="quote"><h2>هل تحتاج إلى عرض سعر؟</h2><p>أرسل لنا نوع المنتج والمقاس والكمية المطلوبة، وسيتواصل معك فريق المبيعات.</p><a class="btn" href="https://wa.me/201067555201?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1" target="_blank" rel="noopener">اطلب عرض سعر الآن</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><h2>تواصل معنا</h2><p>يسعدنا استقبال استفساراتكم وطلبات عروض الأسعار</p></div><div class="contact-grid">
+<div class="contact-card"><h3>بيانات الشركة</h3><p>📍 العبور، القليوبية، مصر</p><p>📞 01067555201</p><p>💬 واتساب: 01067555201</p></div>
+<div class="contact-card"><h3>تواصل سريع</h3><p>للاستفسار عن المنتجات والمقاسات والأكواد والأسعار، تواصل مباشرة مع فريق المبيعات.</p><a class="btn" href="https://wa.me/201067555201" target="_blank" rel="noopener">مراسلة المبيعات على واتساب</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong>NEW PLAST – الشركة المتحدة نيو بلاست</strong><br>العبور، القليوبية، مصر · 01067555201<br>© جميع الحقوق محفوظة</div></footer>
+<a class="float" href="https://wa.me/201067555201" target="_blank" rel="noopener">واتساب</a>
+</body></html>
